@@ -40,6 +40,14 @@ Estimated total time ZZ minutes.
 
 1. Building or improving WebVR tools (est. time X minutes)
 
+1. Supported viewing hardware (e.g. Oculus, Google Cardboard)
+1. Supported input hardware (e.g. Leap)
+1. Working browsers and their support frameworks (e.g. Chrome, Firefox, mobile equivalents)
+1. Existing APIs (e.g. GamepadAPI)
+1. Existing frameworks (e.g. ThreeJS, Unity, SceneVR)
+1. What is actually missing
+1. Experiences listings, beyond vendor stores
+
 # Notes for tutor
 * make a dedicated generator http://yeoman.io/generators/ and/or a VM
 * bring multiple headsets, consider a "bulk" order 1 week ahead
