@@ -35,7 +35,7 @@ Estimated total time 90 minutes.
 1. Where to find help (est. time 5min)
 
 # Contributing to WebVR infrastructure
-Estimated total time ZZ minutes.
+Estimated total time ∞ minutes.
 
 1. Why building or improving WebVR tools (estimated time 5 minutes)
 1. Supported viewing hardware (e.g. Oculus, Google Cardboard)
