@@ -16,7 +16,7 @@ Estimated total time 30 minutes.
 1. Software needed to [[make WebVR|make WebVR]] (est. time 5min)
 
 # Creating for WebVR
-Estimated total time ZZ minutes.
+Estimated total time 90 minutes.
 
 1. Wrap up of the essentials : Web, VR, WebVR, WebGL (estimated time 5 minutes)
 1. Existing frameworks (estimated time 5 minutes)
