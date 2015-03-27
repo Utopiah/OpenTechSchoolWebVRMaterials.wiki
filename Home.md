@@ -8,3 +8,6 @@ Welcome to the OpenTechSchoolWebVRMaterials wiki!
 1. Software needed to make WebVR
 1. Consuming you first WebVR experience
 1. Making you first WebVR experience
+
+Notes for tutor
+* consider a dedicated generator http://yeoman.io/generators/
