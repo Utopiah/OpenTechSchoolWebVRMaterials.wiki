@@ -10,4 +10,5 @@ Welcome to the OpenTechSchoolWebVRMaterials wiki!
 1. Making you first WebVR experience
 
 Notes for tutor
-* consider a dedicated generator http://yeoman.io/generators/
+* make a dedicated generator http://yeoman.io/generators/ and/or a VM
+* brind multiple headsets, consider a "bulk" order 1 week ahead
