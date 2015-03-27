@@ -6,4 +6,4 @@
 1. Point your browser to a WebVR page e.g. https://VR.ChromeExperiments.com or http://mozVR.com
 1. Enjoy!
 
-That's it.
+Note that as of March 2015 an up to date Android mobile phone with Google Chrome is by far the easiest way to try WebVR.
