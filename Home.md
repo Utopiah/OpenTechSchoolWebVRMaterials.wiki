@@ -1,4 +1,4 @@
-Welcome to the OpenTechSchoolWebVRMaterials wiki!
+Welcome to the OpenTechSchool WebVR Materials wiki! This page will gather the materials required to participate to a workshop on WebVR. The workshop will be free and take place in Brussels, Belgium in May, June or July 2015.
 
 # 3 levels
 1. Beginner : Discovering WebVR
