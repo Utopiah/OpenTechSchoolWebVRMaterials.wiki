@@ -1,5 +1,10 @@
 Welcome to the OpenTechSchoolWebVRMaterials wiki!
 
+# 3 levels
+1. Beginner : Discovering WebVR
+1. Intermediate : Creating for WebVR
+1. Hardcore : Contributing to WebVR infrsastructure
+
 # Discovering WebVR
 Estimated total time 34 minutes.
 
