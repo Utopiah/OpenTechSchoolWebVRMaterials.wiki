@@ -26,3 +26,4 @@ Estimated total time ZZ minutes.
 * brind multiple headsets, consider a "bulk" order 1 week ahead
 * map and show the community (Chrome, MozVR, /r/webVR , etc)
 * add to https://github.com/OpenTechSchool-Brussels
+* notify not just the local OTS chapter but also related communities e.g. Be.VR, iMAL, HSBXL, URLAB, JS Meetups (local Ember, Meteor, AngularJS, NodeJS, front-end groups), etc
