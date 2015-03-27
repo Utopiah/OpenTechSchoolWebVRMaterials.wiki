@@ -21,7 +21,7 @@ Estimated total time ZZ minutes.
 
 1. Building or improving WebVR tools (est. time X minutes)
 
-Notes for tutor
+# Notes for tutor
 * make a dedicated generator http://yeoman.io/generators/ and/or a VM
 * brind multiple headsets, consider a "bulk" order 1 week ahead
 * map and show the community (Chrome, MozVR, /r/webVR , etc)
