@@ -50,5 +50,5 @@ Estimated total time ∞ minutes.
 * make a dedicated generator http://yeoman.io/generators/ and/or a VM
 * bring multiple headsets, consider a "bulk" order 1 week ahead
 * map and show the community (Chrome, MozVR, [[/r/webVR|http://www.reddit.com/r/webvr]] , etc) aka "Who is WebVR"
-* add to https://github.com/OpenTechSchool-Brussels after following the appropriate template http://www.meetup.com/OpenTechSchool-Brussels/pages/How_to_start_a_workshop/
+* add to https://github.com/OpenTechSchool-Brussels after following the appropriate template http://www.meetup.com/OpenTechSchool-Brussels/pages/How_to_start_a_workshop/ and https://github.com/OpenTechSchool-Brussels/material-template
 * notify not just the local OTS chapter but also related communities e.g. Be.VR, iMAL, HSBXL, URLAB, JS Meetups (local Ember, Meteor, AngularJS, NodeJS, front-end groups), etc
