@@ -1,6 +1,7 @@
 Welcome to the OpenTechSchoolWebVRMaterials wiki!
 
 Estimated total time ZZ minutes.
+
 1. What is the Web (est. time X minutes)
 1. What is VR (est. time X minutes)
 1. Hardware and software needed for VR
@@ -10,6 +11,7 @@ Estimated total time ZZ minutes.
 1. Consuming you first WebVR experience
 
 Estimated total time ZZ minutes.
+
 1. Making you first WebVR experience (est. time X minutes)
 
 Notes for tutor
