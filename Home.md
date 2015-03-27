@@ -12,3 +12,4 @@ Welcome to the OpenTechSchoolWebVRMaterials wiki!
 Notes for tutor
 * make a dedicated generator http://yeoman.io/generators/ and/or a VM
 * brind multiple headsets, consider a "bulk" order 1 week ahead
+* map and show the community (Chrome, MozVR, /r/webVR , etc)
