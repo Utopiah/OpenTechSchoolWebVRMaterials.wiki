@@ -2,8 +2,8 @@ Welcome to the OpenTechSchool WebVR Materials wiki! This page will gather the ma
 
 # 3 levels
 1. Beginner : [[Discovering WebVR|Discovering WebVR]]
-1. Intermediate : Creating for WebVR
-1. Hardcore : Contributing to WebVR infrsastructure
+1. Intermediate : [[Creating for WebVR|Creating for WebVR]]
+1. Hardcore : [[Contributing to WebVR infrsastructureContributing to WebVR infrsastructure|Contributing to WebVR infrsastructure]]
 
 # Discovering WebVR
 Estimated total time 34 minutes.
