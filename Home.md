@@ -52,3 +52,12 @@ Estimated total time ∞ minutes.
 * map and show the community (Chrome, MozVR, [[/r/webVR|http://www.reddit.com/r/webvr]] , etc) aka "Who is WebVR"
 * add to https://github.com/OpenTechSchool-Brussels after following the appropriate template http://www.meetup.com/OpenTechSchool-Brussels/pages/How_to_start_a_workshop/ and https://github.com/OpenTechSchool-Brussels/material-template
 * notify not just the local OTS chapter but also related communities e.g. Be.VR, iMAL, HSBXL, URLAB, JS Meetups (local Ember, Meteor, AngularJS, NodeJS, front-end groups), etc
+* resources to use
+ * WYSIWYG-ish editor http://threejs.org/editor/
+ * code overlay editor http://mrdoob.com/projects/htmleditor/
+ * ThreeJS http://threejs.org with docs http://threejs.org/docs/
+ * Oculus best practices https://support.oculus.com/hc/en-us/articles/201721313-Where-can-I-find-the-Best-Practices-Guide-
+ * MozVR prototyping recommendations http://mozvr.com/posts/quick-vr-prototypes/
+ * SceneVR http://www.scenevr.com/
+ * Interactive 3D Graphics Course With Three.js https://www.udacity.com/course/cs291
+ * Yeoman for Three.js https://www.udemy.com/yeoman-for-threejs/
