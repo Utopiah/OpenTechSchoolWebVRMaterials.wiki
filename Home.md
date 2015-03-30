@@ -42,7 +42,7 @@ Estimated total time ∞ minutes.
 1. Supported input hardware (e.g. Leap)
 1. Working browsers and their support frameworks (e.g. Chrome, Firefox, mobile equivalents)
 1. Existing APIs (e.g. GamepadAPI)
-1. Existing frameworks (e.g. ThreeJS, Unity, SceneVR)
+1. Existing frameworks (e.g. ThreeJS, Unity, SceneVR, GLAM JS)
 1. What is actually missing
 1. Experiences listings, beyond vendor stores
 
