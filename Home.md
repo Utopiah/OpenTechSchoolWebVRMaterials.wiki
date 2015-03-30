@@ -62,3 +62,5 @@ Estimated total time ∞ minutes.
  * Interactive 3D Graphics Course With Three.js https://www.udacity.com/course/cs291
  * Yeoman for Three.js https://www.udemy.com/yeoman-for-threejs/
  * prefer very well documented code like http://mozvr.github.io/vr-web-examples/mockups-on-cylinders/
+* consider the OTS Processing workshop
+ * at the very least propose a short diff only for people who did participate to that workshop to be able to benefit from it
