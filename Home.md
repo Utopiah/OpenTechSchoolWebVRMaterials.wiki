@@ -13,7 +13,15 @@ Welcome to the OpenTechSchool WebVR Materials wiki! This page will gather the ma
  * https://air.mozilla.org/virtual-reality-the-web-next-steps/
 * make a dedicated generator http://yeoman.io/generators/ and/or a VM
 * bring multiple headsets, consider a "bulk" order 1 week ahead
-* map and show the community (Chrome, MozVR, [[/r/webVR|http://www.reddit.com/r/webvr]] , etc) aka "Who is WebVR"
+* map the community (Chrome, MozVR, [[/r/webVR|http://www.reddit.com/r/webvr]] , etc) aka "Who is WebVR"
+ * hardware developpers e.g. Facebook formely known as Oculus, HTC
+ * language developpers e.g. Javascript
+ * browsers developpers e.g. Google Chrome, Mozilla Firefox
+ * standard developpers e.g. webGL
+ * 3D framework developpers e.g. ThreeJS
+ * webVR framework developpers e.g. SceneVR, THREEX
+ * content distributor e.g. Valve SteamVR, Google Cardboard
+ * content creators e.g. Tatiana Plakhova and others
 * add to https://github.com/OpenTechSchool-Brussels after following the appropriate template http://www.meetup.com/OpenTechSchool-Brussels/pages/How_to_start_a_workshop/ and https://github.com/OpenTechSchool-Brussels/material-template
 * notify not just the local OTS chapter but also related communities e.g. Be.VR, iMAL, HSBXL, URLAB, JS Meetups (local Ember, Meteor, AngularJS, NodeJS, front-end groups), etc
 * resources to use
