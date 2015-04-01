@@ -2,49 +2,8 @@ Welcome to the OpenTechSchool WebVR Materials wiki! This page will gather the ma
 
 # 3 levels
 1. Beginner : [[Discovering WebVR|Discovering WebVR]] (estimated total time 30 minutes)
-1. Intermediate : [[Creating for WebVR|Creating for WebVR]] (est. total time 90 minutes)
+1. Intermediate : [[Creating for WebVR|Creating for WebVR]] (est. total time 130 minutes)
 1. Hardcore : [[Contributing to WebVR infrastructure|Contributing to WebVR infrastructure|Contributing to WebVR infrsastructure]] (est. total time ∞ minutes)
-
-# Discovering WebVR
-Estimated total time 30 minutes.
-
-1. What is the [[Web|What is the Web]] (estimated time 3 minutes)
-1. What is [[VR|What is VR]] (est. time 2min)
-1. [[Hardware and software|Hardware and software needed for VR]] needed for VR (est. time 5min)
-1. What is [[WebVR|What is WebVR]] (est. time 10min)
-1. Software needed to [[consume WebVR|consume WebVR]] (est. time 5min)
-1. Software needed to [[make WebVR|make WebVR]] (est. time 5min)
-
-# Creating for WebVR
-Estimated total time 130 minutes.
-
-1. Wrap up of the essentials : Web, VR, WebVR, WebGL (estimated time 5 minutes)
-1. Existing frameworks (estimated time 5 minutes)
-1. Picking Cardboard with TheeJS and why (est. time 5min)
-1. Setting up the environment (est. time 15min)
-1. Blowing up a working example (est. time 10min)
-1. What is a scene (est. time 5min)
-1. What is a camera (est. time 5min)
-1. What is a renderer (est. time 5min)
-1. What is a stereo renderer (est. time 15min)
-1. What are controls (est. time 15min)
-1. Putting it all back together (est. time 10min)
-1. Changing the example (est. time 5min)
-1. Lessons learned from VR in general (est. time 15min)
-1. Lessons learned on VR interfaces (est. time 15min)
-1. Where to find help (est. time 5min)
-
-# Contributing to WebVR infrastructure
-Estimated total time ∞ minutes.
-
-1. Why building or improving WebVR tools (estimated time 5 minutes)
-1. Supported viewing hardware (e.g. Oculus, Google Cardboard)
-1. Supported input hardware (e.g. Leap)
-1. Working browsers and their support frameworks (e.g. Chrome, Firefox, mobile equivalents)
-1. Existing APIs (e.g. GamepadAPI)
-1. Existing frameworks (e.g. ThreeJS, Unity, SceneVR, GLAM JS)
-1. What is actually missing
-1. Experiences listings, beyond vendor stores
 
 # Notes for tutor
 * make a dedicated generator http://yeoman.io/generators/ and/or a VM
