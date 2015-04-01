@@ -17,7 +17,7 @@ Welcome to the OpenTechSchool WebVR Materials wiki! This page will gather the ma
  * hardware developpers e.g. Facebook formely known as Oculus, HTC
  * language developpers e.g. Javascript
  * browsers developpers e.g. Google Chrome, Mozilla Firefox
- * standard developpers e.g. webGL
+ * standard developpers e.g. webGL, webVR e.g. http://mozvr.github.io/webvr-spec/webvr.html
  * 3D framework developpers e.g. ThreeJS
  * webVR framework developpers e.g. SceneVR, THREEX
  * content distributor e.g. Valve SteamVR, Google Cardboard
