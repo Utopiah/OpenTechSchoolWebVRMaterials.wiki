@@ -10,6 +10,7 @@ Welcome to the OpenTechSchool WebVR Materials wiki! This page will gather the ma
  * http://www.meetup.com/Web-VR/ apparantly no video but slides for some presentations and articles
  * http://www.slideshare.net/auradeluxe/up-and-running-with-web-vr-fall-2014
  * Oculus best practices https://support.oculus.com/hc/en-us/articles/201721313-Where-can-I-find-the-Best-Practices-Guide-
+ * https://air.mozilla.org/virtual-reality-the-web-next-steps/
 * make a dedicated generator http://yeoman.io/generators/ and/or a VM
 * bring multiple headsets, consider a "bulk" order 1 week ahead
 * map and show the community (Chrome, MozVR, [[/r/webVR|http://www.reddit.com/r/webvr]] , etc) aka "Who is WebVR"
