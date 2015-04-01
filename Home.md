@@ -6,6 +6,10 @@ Welcome to the OpenTechSchool WebVR Materials wiki! This page will gather the ma
 1. Hardcore : [[Contributing to WebVR infrastructure|Contributing to WebVR infrastructure|Contributing to WebVR infrsastructure]] (est. total time ∞ minutes)
 
 # Notes for tutor
+* emphasis on lessons learned
+ * http://www.meetup.com/Web-VR/ apparantly no video but slides for some presentations and articles
+ * http://www.slideshare.net/auradeluxe/up-and-running-with-web-vr-fall-2014
+ * Oculus best practices https://support.oculus.com/hc/en-us/articles/201721313-Where-can-I-find-the-Best-Practices-Guide-
 * make a dedicated generator http://yeoman.io/generators/ and/or a VM
 * bring multiple headsets, consider a "bulk" order 1 week ahead
 * map and show the community (Chrome, MozVR, [[/r/webVR|http://www.reddit.com/r/webvr]] , etc) aka "Who is WebVR"
@@ -15,7 +19,6 @@ Welcome to the OpenTechSchool WebVR Materials wiki! This page will gather the ma
  * WYSIWYG-ish editor http://threejs.org/editor/
  * code overlay editor http://mrdoob.com/projects/htmleditor/
  * ThreeJS http://threejs.org with docs http://threejs.org/docs/
- * Oculus best practices https://support.oculus.com/hc/en-us/articles/201721313-Where-can-I-find-the-Best-Practices-Guide-
  * MozVR prototyping recommendations http://mozvr.com/posts/quick-vr-prototypes/
  * SceneVR http://www.scenevr.com/
  * Interactive 3D Graphics Course With Three.js https://www.udacity.com/course/cs291
@@ -23,9 +26,6 @@ Welcome to the OpenTechSchool WebVR Materials wiki! This page will gather the ma
  * prefer very well documented code like http://mozvr.github.io/vr-web-examples/mockups-on-cylinders/
 * consider the OTS Processing workshop
  * at the very least propose a short diff only for people who did participate to that workshop to be able to benefit from it
-* emphasis on lessons learned
- * http://www.meetup.com/Web-VR/ apparantly no video but slides for some presentations and articles
- * http://www.slideshare.net/auradeluxe/up-and-running-with-web-vr-fall-2014
 * calendar
  * Be.VR
  * http://vrjam.challengepost.com
