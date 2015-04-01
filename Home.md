@@ -32,3 +32,6 @@ Welcome to the OpenTechSchool WebVR Materials wiki! This page will gather the ma
  * WYSIWYG-ish http://threejs.org/editor/
  * code overlay http://mrdoob.com/projects/htmleditor/
  * webGL Shader http://www.clicktorelease.com/blog/live-webgl-shader-editor
+* available hardware
+ * output : Fabien's ColorCross + smartphone, Pierre's DK1
+ * input : Fabien's bluetooth selfie shutter, Roman's Playstation bluetooth joysticks, Roman's bluetooth keyboards
