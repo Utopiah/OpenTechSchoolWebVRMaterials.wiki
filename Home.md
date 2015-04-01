@@ -64,3 +64,9 @@ Estimated total time ∞ minutes.
  * prefer very well documented code like http://mozvr.github.io/vr-web-examples/mockups-on-cylinders/
 * consider the OTS Processing workshop
  * at the very least propose a short diff only for people who did participate to that workshop to be able to benefit from it
+* emphasis on lessons learned
+ * http://www.meetup.com/Web-VR/ apparantly no video but slides for some presentations and articles
+ * http://www.slideshare.net/auradeluxe/up-and-running-with-web-vr-fall-2014
+* calendar
+ * Be.VR
+ * http://vrjam.challengepost.com
