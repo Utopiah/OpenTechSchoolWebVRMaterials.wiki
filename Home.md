@@ -36,3 +36,6 @@ Welcome to the OpenTechSchool WebVR Materials wiki! This page will gather the ma
 * available hardware
  * output : Fabien's ColorCross + smartphone, Pierre's DK1
  * input : Fabien's bluetooth selfie shutter, Roman's Playstation bluetooth joysticks, Roman's bluetooth keyboards
+* reddit suggestions
+ * http://www.reddit.com/r/WebVR/comments/30hw6e/preparing_an_opentechschool_workshop_on_webvr_in/
+ * http://www.reddit.com/r/virtualreality/comments/311j0w/lessons_learned_for_a_small_vr_workshop/
