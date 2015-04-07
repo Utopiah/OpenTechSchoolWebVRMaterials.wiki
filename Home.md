@@ -29,6 +29,7 @@ Welcome to the OpenTechSchool WebVR Materials wiki! This page will gather the ma
  * MozVR prototyping recommendations http://mozvr.com/posts/quick-vr-prototypes/
  * SceneVR http://www.scenevr.com/
  * Interactive 3D Graphics Course With Three.js https://www.udacity.com/course/cs291
+ * http://webGLfundamentals.org
  * Yeoman for Three.js https://www.udemy.com/yeoman-for-threejs/
  * prefer very well documented code like http://mozvr.github.io/vr-web-examples/mockups-on-cylinders/
 * consider the OTS Processing workshop
