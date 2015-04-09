@@ -6,6 +6,8 @@ Welcome to the OpenTechSchool WebVR Materials wiki! This page will gather the ma
 1. Hardcore : [[Contributing to WebVR infrastructure|Contributing to WebVR infrastructure|Contributing to WebVR infrsastructure]] (est. total time ∞ minutes)
 
 # Notes for tutor
+* results of discussion of Wednesday evening 8/4/2015
+ * [[Participating to the webVR revolution]]
 * emphasis on lessons learned
  * http://www.meetup.com/Web-VR/ apparantly no video but slides for some presentations and articles
  * http://www.slideshare.net/auradeluxe/up-and-running-with-web-vr-fall-2014
