@@ -122,7 +122,7 @@ This scene will display the same scene but now a small plane in the corner of th
 * can the interface be object dependent
 
 ## 6 : Linking between scenes
-This scene will display the same scene but a plane will be added as a ceiling. The ceiling will showcase as a texture a screenshot of the scene from another participant. The other participant will provide a direct link to his scene (either using a public facing web server or sharing the files of the scenes). Looking at the plane for 10 seconds will trigger an open link action, opening the page of the scene. Participants will then form a ring of interlinked scenes.
+This scene will display the same scene but a plane will be added as a ceiling. The ceiling will showcase as a texture a screenshot of the scene from another participant. The other participant will provide a direct link to his scene (either using a public facing web server or sharing the files of the scenes, consequently making it stateless). Looking at the plane for 10 seconds will trigger an open link action, opening the page of the scene. Participants will then form a ring of interlinked scenes.
 
 ### Key concepts
 * link between scenes
@@ -131,5 +131,6 @@ This scene will display the same scene but a plane will be added as a ceiling. T
 * use a half-dome or another shape instead of a plane
 
 ### Provocative problems left
+* why not stateful
 * can this work across platforms, across browsers
 * is it safe
