@@ -17,7 +17,7 @@ Having an internet connection.
 #Steps with their key concepts
 
 ## 0 : Setting a 3D scene
-This scene will display a 3D cube with a basic material thanks to a camera pointing at it and a light illuminating the scene
+This scene will display a 3D cube with a basic material thanks to a camera pointing at it and a light illuminating the scene. ![](http://fabien.benetou.fr/pub/home/WebVRWorkshop/draw1.jpg)
 
 ### Key concepts
 * 3D primitive
