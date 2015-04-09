@@ -23,6 +23,7 @@ This scene will display a 3D cube with a basic material thanks to a camera point
 * 3D primitive
 * camera
 * light
+* properties of a primitive
 
 ### Degrees of freedom
 * size of the cube
@@ -42,6 +43,7 @@ This scene will now display the same 3D cube but rotating around the position of
 * object movement
 * stereoscopic effect
 * head tracking
+* relative vs absolute coordinates
 
 ### Degrees of freedom
 * position of the cube
@@ -54,14 +56,16 @@ This scene will now display the same 3D cube but rotating around the position of
 * no possibility to walk around
 
 ## 2 : Natural interactions
-This scene will now display the same 3D cube but in a corner of a plane at floor level. The user will be able to move around within the boundaries of that plane. Touching the cube will activate it by changing its colour and turning on a light.
+This scene will now display the same 3D cube but in a corner of a plane at floor level. Pressing a button on a Bluetooth gamepad or keyboard will change the position of the camera. The user, equivalent to the camera, will be able to move around only within the boundaries of that plane. Touching the cube will activate it by changing its colour and turning on a light.
 
 ### Key concepts
+* handling keypresses
 * camera movement
 * scene boundaries
 * objects as activable
 
 ### Degrees of freedom
+* speed of movement
 * size of the plane
 * exploring the scene in VR
 
@@ -100,3 +104,19 @@ This scene will now display several 3D cubes and several coloured planes. Planes
 ### Provocative problems left
 * what other medium can be used
 * what is more efficient than ray-picking
+* simply cubes and square planes
+
+## 5 : Interface
+This scene will display the same scene but now a small plane in the corner of the scene will follow the camera. Pressing a button on a Bluetooth gamepad or keyboard will display the plane closer to the centre of the scene and block it there. Head movement will consequently not change its positions, user movement will be impossible. A current item of the menu will be selected. Using ray-picking few-seconds on it will activate the item. The item will change the scene globally by turning on and off the light.
+
+### Key concepts
+* floating interface
+* switchable modes of interactions
+
+### Degrees of freedom
+* style of the menu
+* action of the items of the menu
+
+### Provocative problems left
+* can the interface change multiple objects of the scene simultaneously
+* can the interface be object dependent
