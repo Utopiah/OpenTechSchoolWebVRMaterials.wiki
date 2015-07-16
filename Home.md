@@ -15,7 +15,7 @@ Welcome to the OpenTechSchool WebVR Materials wiki! This page will gather the ma
  * https://air.mozilla.org/virtual-reality-the-web-next-steps/
 * make a dedicated generator http://yeoman.io/generators/ and/or a VM
 * bring multiple headsets, consider a "bulk" order 1 week ahead
-* map the community (Chrome, MozVR, [[/r/webVR|http://www.reddit.com/r/webvr]] , etc) aka "Who is WebVR"
+* map the community (Chrome, MozVR, [[/r/webVR|http://www.reddit.com/r/webvr]] , etc) aka "Who is WebVR" e.g. https://medium.com/@mccannatron/virtual-reality-vr-market-ecosystem-map-e6090af2e2af
  * hardware developpers e.g. Facebook formely known as Oculus, HTC
  * language developpers e.g. Javascript
  * browsers developpers e.g. Google Chrome, Mozilla Firefox
